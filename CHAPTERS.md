@@ -1,0 +1,17 @@
+# Chapter index
+
+- [How to reason about an interconnect](docs/start.md)
+- [1. Choosing an interconnect topology](docs/01.md)
+- [2. Switching and buffering](docs/02.md)
+- [3. Progress properties in switching fabrics](docs/03.md)
+- [4. Choosing routes and allocating resources](docs/04.md)
+- [5. Making group operations efficient](docs/05.md)
+- [6. Preserving progress after component failures](docs/06.md)
+- [7. A network has to fit somewhere](docs/07.md)
+- [8. From an application buffer to a fabric transfer](docs/08.md)
+- [9. Measure the network you built, not the one you hoped for](docs/09.md)
+- [Appendix A: State the deadlock model before making a claim](docs/app-a.md)
+- [Appendix B: Read the interconnect shorthand](docs/app-b.md)
+- [Interconnect labs](docs/labs.md)
+- [Interconnect self-checks](docs/review.md)
+- [Edition and sources](docs/references.md)

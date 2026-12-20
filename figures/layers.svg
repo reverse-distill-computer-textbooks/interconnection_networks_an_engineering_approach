@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" role="img" aria-labelledby="t d">
+<title id="t">Three design choices for a fabric</title><desc id="d">Placement chooses communication demand, routing chooses allowed links, and flow control chooses when to advance.</desc>
+<rect width="720" height="160" rx="14" fill="#eef6fc"/>
+<g fill="#fff" stroke="#6583a0"><rect x="19" y="46" width="205" height="87" rx="10"/><rect x="258" y="46" width="205" height="87" rx="10"/><rect x="497" y="46" width="205" height="87" rx="10"/></g>
+<g font-family="sans-serif" fill="#1a3654" text-anchor="middle"><text x="360" y="29" font-weight="bold" font-size="20">Diagnose an interconnect from the workload up</text><text x="122" y="79" font-size="19">Placement</text><text x="122" y="108" font-size="14">Who communicates?</text><text x="360" y="79" font-size="19">Routing</text><text x="360" y="108" font-size="14">Where can data go?</text><text x="599" y="79" font-size="19">Flow control</text><text x="599" y="108" font-size="14">When can it advance?</text></g>
+</svg>

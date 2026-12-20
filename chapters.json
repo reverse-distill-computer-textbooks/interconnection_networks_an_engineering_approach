@@ -1,0 +1,77 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "How to reason about an interconnect",
+    "part": "Orientation"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Choosing an interconnect topology",
+    "part": "Topology, switching and progress"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Switching and buffering",
+    "part": "Topology, switching and progress"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Progress properties in switching fabrics",
+    "part": "Topology, switching and progress"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Choosing routes and allocating resources",
+    "part": "Routing and collectives"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Making group operations efficient",
+    "part": "Routing and collectives"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Preserving progress after component failures",
+    "part": "Routing and collectives"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. A network has to fit somewhere",
+    "part": "Implementation and evaluation"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. From an application buffer to a fabric transfer",
+    "part": "Implementation and evaluation"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Measure the network you built, not the one you hoped for",
+    "part": "Implementation and evaluation"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A: State the deadlock model before making a claim",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B: Read the interconnect shorthand",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/labs.md",
+    "title": "Interconnect labs",
+    "part": "Practice and sources"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Interconnect self-checks",
+    "part": "Practice and sources"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and sources",
+    "part": "Practice and sources"
+  }
+]
